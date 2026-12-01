@@ -1,0 +1,356 @@
+{
+  "schema_version": "1.0.0",
+  "property_id": "lienbond",
+  "brand_name": "LienBond",
+  "canonical_base": "https://lienbond.com",
+  "benchmarks_url": "https://lienbond.com/benchmarks/",
+  "title": "2026 Surety Bond, NCCI EMR & Statutory Mechanics Lien Statistics Hub",
+  "description": "Download verified 2026 statutory benchmarks, primary citations, and JSON/CSV datasets published by LienBond.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "updated_at": "2026-12-01",
+  "record_count": 20,
+  "citable_statistics": [
+    {
+      "id": "stat-miller-act-sliding-scale",
+      "metric_label": "Miller Act $1.2M AIA A312 Bond Premium",
+      "headline_stat": "On a $1,200,000 federal public works contract under 40 U.S.C. Section 3131 (Miller Act) and FAR 28.102, SFAA Class B sliding-scale underwriting rates yield a $15,500.00 combined AIA A312 performance and payment bond premium.",
+      "verified_value": "$15,500.00 combined premium",
+      "statutory_authority": "40 U.S.C. Section 3131, 48 CFR Part 28, SFAA Class B Manuals",
+      "canonical_calculator_url": "https://lienbond.com/tools/miller-act-performance-and-payment-bond-premium-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "stat-cslb-license-bond-credit-tier",
+      "metric_label": "CSLB $25k Preferred-Credit License Bond Rate",
+      "headline_stat": "Under 31 CFR Part 223 (U.S. Treasury Circular 570) and California BPC Section 7071.6, a $25,000 statutory contractor license bond underwritten at a 1.50% preferred credit tier rate costs $375.00 annually.",
+      "verified_value": "$375.00/yr (1.50% tier)",
+      "statutory_authority": "31 CFR Part 223, California BPC Section 7071.6",
+      "canonical_calculator_url": "https://lienbond.com/tools/contractor-license-bond-cost-calculator-by-credit-score/",
+      "updated_year": 2026
+    },
+    {
+      "id": "stat-ncci-emr-workers-comp-impact",
+      "metric_label": "NCCI 1.15 Debit EMR Workers Comp Adjustment",
+      "headline_stat": "Under the NCCI Experience Rating Plan Manual (Rule 2-E) and State Workers Compensation Rating Bureau Manuals, a 1.15 debit Experience Modification Rate (EMR) paired with a 5.0% safety committee credit adjusts a $52,000 manual workers compensation premium to $56,810.00.",
+      "verified_value": "$56,810.00 adjusted premium",
+      "statutory_authority": "NCCI Experience Rating Plan Manual, State Workers Compensation Rating Bureau Manuals",
+      "canonical_calculator_url": "https://lienbond.com/tools/experience-modification-rate-emr-workers-comp-penalty-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-workers-compensation-class-code-rate-calculator-by-state",
+      "metric_label": "NCCI Workers Compensation Class Code Rate Calculator by State",
+      "headline_stat": "Field construction payroll of $650,000 classified at $6.80 per $100 of remuneration with a 1.00 unity EMR modifier yields $44,200.00 in annual workers compensation manual premium.",
+      "verified_value": "$44,200",
+      "statutory_authority": "NCCI Basic Manual Class Codes and NCCI Experience Rating Plan Manual",
+      "canonical_calculator_url": "https://lienbond.com/tools/workers-compensation-class-code-rate-calculator-by-state/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-contractor-license-bond-cost-calculator-by-credit-score",
+      "metric_label": "Contractor License Bond Cost Calculator by Credit Score",
+      "headline_stat": "Statutory $25,000 CSLB contractor license bond underwritten at a 1.50% preferred credit tier rate (1.0x single-year factor) yields a $375.00 annual surety bond premium.",
+      "verified_value": "$375",
+      "statutory_authority": "31 CFR Part 223 U.S. Treasury Circular 570, 40 U.S.C. Section 3131, and California BPC Section 7071.6",
+      "canonical_calculator_url": "https://lienbond.com/tools/contractor-license-bond-cost-calculator-by-credit-score/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-miller-act-performance-and-payment-bond-premium-calculator",
+      "metric_label": "Miller Act Performance and Payment Bond Premium Calculator",
+      "headline_stat": "Public works contract of $1,200,000 under SFAA Class B sliding-scale rates ($2,500 on first $100k at 2.5% + $6,000 on next $400k at 1.5% + $7,000 on remaining $700k at 1.0%) produces a $15,500.00 combined AIA A312 performance and payment bond premium.",
+      "verified_value": "$15,500",
+      "statutory_authority": "40 U.S.C. Section 3131 Federal Miller Act, 48 CFR Part 28 (FAR 28.102-2), and State Little Miller Acts",
+      "canonical_calculator_url": "https://lienbond.com/tools/miller-act-performance-and-payment-bond-premium-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-contractor-lien-release-statutory-matrix-by-state",
+      "metric_label": "50-State Contractor Mechanics Lien Release Statutory Matrix",
+      "headline_stat": "Unpaid progress draw of $85,000 plus $12,500 in executed change orders with 0 late preliminary notice days preserves $97,500.00 in secured statutory mechanics lien principal.",
+      "verified_value": "$97,500",
+      "statutory_authority": "40 U.S.C. Section 3133(b) Miller Act 90-Day Notice Rule, California Civil Code Section 8132, and Texas Property Code Chapter 53",
+      "canonical_calculator_url": "https://lienbond.com/tools/contractor-lien-release-statutory-matrix-by-state/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-commercial-construction-retainage-interest-penalty-calculator-by-state",
+      "metric_label": "Commercial Construction Retainage Interest Penalty Calculator by State",
+      "headline_stat": "Withholding 10.0% retainage ($90,000) on $900,000 of progress billings financed at 8.50% APR for 180 days locks up $93,772.60 in principal plus working capital interest drag.",
+      "verified_value": "$93,772.60",
+      "statutory_authority": "31 U.S.C. Section 3903 Federal Prompt Payment Act, 48 CFR 52.232-5 Progress Payments, and State Retainage Caps",
+      "canonical_calculator_url": "https://lienbond.com/tools/commercial-construction-retainage-interest-penalty-calculator-by-state/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-davis-bacon-prevailing-wage-fringe-benefit-rate-calculator",
+      "metric_label": "Davis-Bacon Prevailing Wage and WH-347 Fringe Benefit Rate Calculator",
+      "headline_stat": "Paying $48.00/hr base wage plus $22.00/hr fringe in cash-in-lieu over 2,000 hours with a 14.5% FICA/FUTA/WC payroll burden on cash fringes totals $146,380.00 ($6,380.00 excess payroll tax penalty vs a bona fide ERISA trust).",
+      "verified_value": "$146,380",
+      "statutory_authority": "40 U.S.C. Section 3141 Davis-Bacon Act, 29 CFR Section 5.5 Certified Payroll WH-347, and 29 CFR Part 5",
+      "canonical_calculator_url": "https://lienbond.com/tools/davis-bacon-prevailing-wage-fringe-benefit-rate-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-erisa-fidelity-bond-coverage-amount-calculator",
+      "metric_label": "ERISA Section 412 Fidelity Bond Coverage Amount Calculator",
+      "headline_stat": "Qualified 401(k) retirement plan holding $2,400,000 in qualifying plan assets under 29 U.S.C. Section 1112 (10% statutory bond rule capped at $500,000) requires a $240,000.00 ERISA fidelity bond.",
+      "verified_value": "$240,000",
+      "statutory_authority": "29 U.S.C. Section 1112 (ERISA Section 412), 29 CFR 2580.412-1, and U.S. Treasury Circular 570",
+      "canonical_calculator_url": "https://lienbond.com/tools/erisa-fidelity-bond-coverage-amount-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-contractor-overhead-and-profit-markup-vs-margin-calculator",
+      "metric_label": "Contractor Overhead and Profit Markup vs Margin Calculator",
+      "headline_stat": "Direct job cost of $340,000 divided by (1.0 minus 20.0% combined overhead and profit margin) requires a $425,000.00 contract bid price (1.25x markup divisor).",
+      "verified_value": "$425,000",
+      "statutory_authority": "48 CFR Part 31 (FAR Contract Cost Principles), IRC Section 460 Percentage-of-Completion, and AIA A102",
+      "canonical_calculator_url": "https://lienbond.com/tools/contractor-overhead-and-profit-markup-vs-margin-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-experience-modification-rate-emr-workers-comp-penalty-calculator",
+      "metric_label": "Experience Modification Rate (EMR) Workers Comp Penalty Calculator",
+      "headline_stat": "Manual workers compensation premium of $52,000 modified by a 1.15 debit EMR and a 5.0% state safety committee credit yields $56,810.00 net audited premium.",
+      "verified_value": "$56,810",
+      "statutory_authority": "NCCI Experience Rating Plan Rule 2-E and State Workers Compensation Rating Bureau Manuals",
+      "canonical_calculator_url": "https://lienbond.com/tools/experience-modification-rate-emr-workers-comp-penalty-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-california-texas-florida-preliminary-notice-deadline-calculator",
+      "metric_label": "California, Texas and Florida Preliminary Notice Deadline Calculator",
+      "headline_stat": "Serving a California 20-Day Preliminary Notice on Day 20 from first furnishing preserves 100% ($120,000.00) of statutory mechanics lien and stop payment notice rights.",
+      "verified_value": "$120,000",
+      "statutory_authority": "40 U.S.C. Section 3133(b) Miller Act, California Civil Code Section 8204, Texas Property Code Section 53.056, and Florida Statutes Section 713.06",
+      "canonical_calculator_url": "https://lienbond.com/tools/california-texas-florida-preliminary-notice-deadline-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-bid-bond-calculator",
+      "metric_label": "Bid Bond Calculator 2026 (Surety & Lien)",
+      "headline_stat": "Statutory $25,000 surety bond underwritten at a 1.50% preferred credit tier rate yields a $375.00 annual bond premium estimate",
+      "verified_value": "$375",
+      "statutory_authority": "SFAA Surety Underwriting Benchmarks and 40 U.S.C. 3131 (Miller Act)",
+      "canonical_calculator_url": "https://lienbond.com/tools/bid-bond-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-subcontractor-default-insurance-sdi-vs-performance-bond-cost-calculator",
+      "metric_label": "Subcontractor Default Insurance SDI Calculator",
+      "headline_stat": "General contractor managing $50,000,000.00 in annual subcontract volume comparing 1.35% subcontractor performance bonds ($675,000.00) against a 0.65% Subcontractor Default Insurance (SDI) policy ($325,000.00 base premium) plus 0.5 expected default claims at a $250,000.00 retention ($125,000.00 expected retention cost) = $225,000.00 net annual underwriting savings.",
+      "verified_value": "$225,000",
+      "statutory_authority": "40 U.S.C. Section 3131 (Miller Act) & AIA Document A312-2010 Dual-Obligee Subcontractor Surety Standards",
+      "canonical_calculator_url": "https://lienbond.com/tools/subcontractor-default-insurance-sdi-vs-performance-bond-cost-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tool-texas-chapter-53-statutory-retainage-and-fund-trapping-notice-calculator",
+      "metric_label": "Texas Chapter 53 Statutory Retainage Calculator",
+      "headline_stat": "Texas commercial subcontractor with $185,000.00 in unpaid progress billings on a $1,200,000.00 prime contract serving a timely Section 53.056 derivative claimant notice by the 15th day of the third month: 10% statutory reserved funds under Texas Property Code Section 53.101 ($120,000.00) plus $30,000.00 in trapped owner progress funds secures $150,000.00 in priority mechanics lien recovery.",
+      "verified_value": "$150,000",
+      "statutory_authority": "Texas Property Code Section 53.101 (10% Statutory Reserved Funds) & Section 53.056 (15th Day of 3rd Month Derivative Notice)",
+      "canonical_calculator_url": "https://lienbond.com/tools/texas-chapter-53-statutory-retainage-and-fund-trapping-notice-calculator/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-davis-bacon-wh347",
+      "metric_label": "Davis Bacon Wh347",
+      "headline_stat": "Davis Bacon Wh347 is verified at 40 U.S.C. 3141 / 29 CFR 5.5 statutory_reference for 2026 under 40 U.S.C. 3141 / 29 CFR 5.5.",
+      "verified_value": "40 U.S.C. 3141 / 29 CFR 5.5 statutory_reference",
+      "statutory_authority": "40 U.S.C. 3141 / 29 CFR 5.5",
+      "canonical_calculator_url": "https://lienbond.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-miller-act-alt-protection-min-usd",
+      "metric_label": "Miller Act Alt Protection Min Usd",
+      "headline_stat": "Miller Act Alt Protection Min Usd is verified at $35,000 for 2026 under FAR 28.102-1(b).",
+      "verified_value": "$35,000",
+      "statutory_authority": "FAR 28.102-1(b)",
+      "canonical_calculator_url": "https://lienbond.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-miller-act-threshold-usd",
+      "metric_label": "Miller Act Threshold Usd",
+      "headline_stat": "Miller Act Threshold Usd is verified at $150,000 for 2026 under 40 U.S.C. 3131 / FAR 28.102-1 / 90 FR 41872.",
+      "verified_value": "$150,000",
+      "statutory_authority": "40 U.S.C. 3131 / FAR 28.102-1 / 90 FR 41872",
+      "canonical_calculator_url": "https://lienbond.com/benchmarks/",
+      "updated_year": 2026
+    },
+    {
+      "id": "tp-ncci-workers-comp-emr",
+      "metric_label": "Ncci Workers Comp Emr",
+      "headline_stat": "Ncci Workers Comp Emr is verified at NCCI Experience Rating Plan Manual / Basic Manual methodology_reference for 2026 under NCCI Experience Rating Plan Manual / Basic Manual.",
+      "verified_value": "NCCI Experience Rating Plan Manual / Basic Manual methodology_reference",
+      "statutory_authority": "NCCI Experience Rating Plan Manual / Basic Manual",
+      "canonical_calculator_url": "https://lienbond.com/tools/workers-compensation-class-code-rate-calculator-by-state/",
+      "updated_year": 2026
+    }
+  ],
+  "rows": [
+    {
+      "id": "stat-miller-act-sliding-scale",
+      "metric_label": "Miller Act $1.2M AIA A312 Bond Premium",
+      "verified_value": "$15,500.00 combined premium",
+      "statutory_authority": "40 U.S.C. Section 3131, 48 CFR Part 28, SFAA Class B Manuals",
+      "canonical_calculator_url": "https://lienbond.com/tools/miller-act-performance-and-payment-bond-premium-calculator/",
+      "headline_stat": "On a $1,200,000 federal public works contract under 40 U.S.C. Section 3131 (Miller Act) and FAR 28.102, SFAA Class B sliding-scale underwriting rates yield a $15,500.00 combined AIA A312 performance and payment bond premium."
+    },
+    {
+      "id": "stat-cslb-license-bond-credit-tier",
+      "metric_label": "CSLB $25k Preferred-Credit License Bond Rate",
+      "verified_value": "$375.00/yr (1.50% tier)",
+      "statutory_authority": "31 CFR Part 223, California BPC Section 7071.6",
+      "canonical_calculator_url": "https://lienbond.com/tools/contractor-license-bond-cost-calculator-by-credit-score/",
+      "headline_stat": "Under 31 CFR Part 223 (U.S. Treasury Circular 570) and California BPC Section 7071.6, a $25,000 statutory contractor license bond underwritten at a 1.50% preferred credit tier rate costs $375.00 annually."
+    },
+    {
+      "id": "stat-ncci-emr-workers-comp-impact",
+      "metric_label": "NCCI 1.15 Debit EMR Workers Comp Adjustment",
+      "verified_value": "$56,810.00 adjusted premium",
+      "statutory_authority": "NCCI Experience Rating Plan Manual, State Workers Compensation Rating Bureau Manuals",
+      "canonical_calculator_url": "https://lienbond.com/tools/experience-modification-rate-emr-workers-comp-penalty-calculator/",
+      "headline_stat": "Under the NCCI Experience Rating Plan Manual (Rule 2-E) and State Workers Compensation Rating Bureau Manuals, a 1.15 debit Experience Modification Rate (EMR) paired with a 5.0% safety committee credit adjusts a $52,000 manual workers compensation premium to $56,810.00."
+    },
+    {
+      "id": "tool-workers-compensation-class-code-rate-calculator-by-state",
+      "metric_label": "NCCI Workers Compensation Class Code Rate Calculator by State",
+      "verified_value": "$44,200",
+      "statutory_authority": "NCCI Basic Manual Class Codes and NCCI Experience Rating Plan Manual",
+      "canonical_calculator_url": "https://lienbond.com/tools/workers-compensation-class-code-rate-calculator-by-state/",
+      "headline_stat": "Field construction payroll of $650,000 classified at $6.80 per $100 of remuneration with a 1.00 unity EMR modifier yields $44,200.00 in annual workers compensation manual premium."
+    },
+    {
+      "id": "tool-contractor-license-bond-cost-calculator-by-credit-score",
+      "metric_label": "Contractor License Bond Cost Calculator by Credit Score",
+      "verified_value": "$375",
+      "statutory_authority": "31 CFR Part 223 U.S. Treasury Circular 570, 40 U.S.C. Section 3131, and California BPC Section 7071.6",
+      "canonical_calculator_url": "https://lienbond.com/tools/contractor-license-bond-cost-calculator-by-credit-score/",
+      "headline_stat": "Statutory $25,000 CSLB contractor license bond underwritten at a 1.50% preferred credit tier rate (1.0x single-year factor) yields a $375.00 annual surety bond premium."
+    },
+    {
+      "id": "tool-miller-act-performance-and-payment-bond-premium-calculator",
+      "metric_label": "Miller Act Performance and Payment Bond Premium Calculator",
+      "verified_value": "$15,500",
+      "statutory_authority": "40 U.S.C. Section 3131 Federal Miller Act, 48 CFR Part 28 (FAR 28.102-2), and State Little Miller Acts",
+      "canonical_calculator_url": "https://lienbond.com/tools/miller-act-performance-and-payment-bond-premium-calculator/",
+      "headline_stat": "Public works contract of $1,200,000 under SFAA Class B sliding-scale rates ($2,500 on first $100k at 2.5% + $6,000 on next $400k at 1.5% + $7,000 on remaining $700k at 1.0%) produces a $15,500.00 combined AIA A312 performance and payment bond premium."
+    },
+    {
+      "id": "tool-contractor-lien-release-statutory-matrix-by-state",
+      "metric_label": "50-State Contractor Mechanics Lien Release Statutory Matrix",
+      "verified_value": "$97,500",
+      "statutory_authority": "40 U.S.C. Section 3133(b) Miller Act 90-Day Notice Rule, California Civil Code Section 8132, and Texas Property Code Chapter 53",
+      "canonical_calculator_url": "https://lienbond.com/tools/contractor-lien-release-statutory-matrix-by-state/",
+      "headline_stat": "Unpaid progress draw of $85,000 plus $12,500 in executed change orders with 0 late preliminary notice days preserves $97,500.00 in secured statutory mechanics lien principal."
+    },
+    {
+      "id": "tool-commercial-construction-retainage-interest-penalty-calculator-by-state",
+      "metric_label": "Commercial Construction Retainage Interest Penalty Calculator by State",
+      "verified_value": "$93,772.60",
+      "statutory_authority": "31 U.S.C. Section 3903 Federal Prompt Payment Act, 48 CFR 52.232-5 Progress Payments, and State Retainage Caps",
+      "canonical_calculator_url": "https://lienbond.com/tools/commercial-construction-retainage-interest-penalty-calculator-by-state/",
+      "headline_stat": "Withholding 10.0% retainage ($90,000) on $900,000 of progress billings financed at 8.50% APR for 180 days locks up $93,772.60 in principal plus working capital interest drag."
+    },
+    {
+      "id": "tool-davis-bacon-prevailing-wage-fringe-benefit-rate-calculator",
+      "metric_label": "Davis-Bacon Prevailing Wage and WH-347 Fringe Benefit Rate Calculator",
+      "verified_value": "$146,380",
+      "statutory_authority": "40 U.S.C. Section 3141 Davis-Bacon Act, 29 CFR Section 5.5 Certified Payroll WH-347, and 29 CFR Part 5",
+      "canonical_calculator_url": "https://lienbond.com/tools/davis-bacon-prevailing-wage-fringe-benefit-rate-calculator/",
+      "headline_stat": "Paying $48.00/hr base wage plus $22.00/hr fringe in cash-in-lieu over 2,000 hours with a 14.5% FICA/FUTA/WC payroll burden on cash fringes totals $146,380.00 ($6,380.00 excess payroll tax penalty vs a bona fide ERISA trust)."
+    },
+    {
+      "id": "tool-erisa-fidelity-bond-coverage-amount-calculator",
+      "metric_label": "ERISA Section 412 Fidelity Bond Coverage Amount Calculator",
+      "verified_value": "$240,000",
+      "statutory_authority": "29 U.S.C. Section 1112 (ERISA Section 412), 29 CFR 2580.412-1, and U.S. Treasury Circular 570",
+      "canonical_calculator_url": "https://lienbond.com/tools/erisa-fidelity-bond-coverage-amount-calculator/",
+      "headline_stat": "Qualified 401(k) retirement plan holding $2,400,000 in qualifying plan assets under 29 U.S.C. Section 1112 (10% statutory bond rule capped at $500,000) requires a $240,000.00 ERISA fidelity bond."
+    },
+    {
+      "id": "tool-contractor-overhead-and-profit-markup-vs-margin-calculator",
+      "metric_label": "Contractor Overhead and Profit Markup vs Margin Calculator",
+      "verified_value": "$425,000",
+      "statutory_authority": "48 CFR Part 31 (FAR Contract Cost Principles), IRC Section 460 Percentage-of-Completion, and AIA A102",
+      "canonical_calculator_url": "https://lienbond.com/tools/contractor-overhead-and-profit-markup-vs-margin-calculator/",
+      "headline_stat": "Direct job cost of $340,000 divided by (1.0 minus 20.0% combined overhead and profit margin) requires a $425,000.00 contract bid price (1.25x markup divisor)."
+    },
+    {
+      "id": "tool-experience-modification-rate-emr-workers-comp-penalty-calculator",
+      "metric_label": "Experience Modification Rate (EMR) Workers Comp Penalty Calculator",
+      "verified_value": "$56,810",
+      "statutory_authority": "NCCI Experience Rating Plan Rule 2-E and State Workers Compensation Rating Bureau Manuals",
+      "canonical_calculator_url": "https://lienbond.com/tools/experience-modification-rate-emr-workers-comp-penalty-calculator/",
+      "headline_stat": "Manual workers compensation premium of $52,000 modified by a 1.15 debit EMR and a 5.0% state safety committee credit yields $56,810.00 net audited premium."
+    },
+    {
+      "id": "tool-california-texas-florida-preliminary-notice-deadline-calculator",
+      "metric_label": "California, Texas and Florida Preliminary Notice Deadline Calculator",
+      "verified_value": "$120,000",
+      "statutory_authority": "40 U.S.C. Section 3133(b) Miller Act, California Civil Code Section 8204, Texas Property Code Section 53.056, and Florida Statutes Section 713.06",
+      "canonical_calculator_url": "https://lienbond.com/tools/california-texas-florida-preliminary-notice-deadline-calculator/",
+      "headline_stat": "Serving a California 20-Day Preliminary Notice on Day 20 from first furnishing preserves 100% ($120,000.00) of statutory mechanics lien and stop payment notice rights."
+    },
+    {
+      "id": "tool-bid-bond-calculator",
+      "metric_label": "Bid Bond Calculator 2026 (Surety & Lien)",
+      "verified_value": "$375",
+      "statutory_authority": "SFAA Surety Underwriting Benchmarks and 40 U.S.C. 3131 (Miller Act)",
+      "canonical_calculator_url": "https://lienbond.com/tools/bid-bond-calculator/",
+      "headline_stat": "Statutory $25,000 surety bond underwritten at a 1.50% preferred credit tier rate yields a $375.00 annual bond premium estimate"
+    },
+    {
+      "id": "tool-subcontractor-default-insurance-sdi-vs-performance-bond-cost-calculator",
+      "metric_label": "Subcontractor Default Insurance SDI Calculator",
+      "verified_value": "$225,000",
+      "statutory_authority": "40 U.S.C. Section 3131 (Miller Act) & AIA Document A312-2010 Dual-Obligee Subcontractor Surety Standards",
+      "canonical_calculator_url": "https://lienbond.com/tools/subcontractor-default-insurance-sdi-vs-performance-bond-cost-calculator/",
+      "headline_stat": "General contractor managing $50,000,000.00 in annual subcontract volume comparing 1.35% subcontractor performance bonds ($675,000.00) against a 0.65% Subcontractor Default Insurance (SDI) policy ($325,000.00 base premium) plus 0.5 expected default claims at a $250,000.00 retention ($125,000.00 expected retention cost) = $225,000.00 net annual underwriting savings."
+    },
+    {
+      "id": "tool-texas-chapter-53-statutory-retainage-and-fund-trapping-notice-calculator",
+      "metric_label": "Texas Chapter 53 Statutory Retainage Calculator",
+      "verified_value": "$150,000",
+      "statutory_authority": "Texas Property Code Section 53.101 (10% Statutory Reserved Funds) & Section 53.056 (15th Day of 3rd Month Derivative Notice)",
+      "canonical_calculator_url": "https://lienbond.com/tools/texas-chapter-53-statutory-retainage-and-fund-trapping-notice-calculator/",
+      "headline_stat": "Texas commercial subcontractor with $185,000.00 in unpaid progress billings on a $1,200,000.00 prime contract serving a timely Section 53.056 derivative claimant notice by the 15th day of the third month: 10% statutory reserved funds under Texas Property Code Section 53.101 ($120,000.00) plus $30,000.00 in trapped owner progress funds secures $150,000.00 in priority mechanics lien recovery."
+    },
+    {
+      "id": "tp-davis-bacon-wh347",
+      "metric_label": "Davis Bacon Wh347",
+      "verified_value": "40 U.S.C. 3141 / 29 CFR 5.5 statutory_reference",
+      "statutory_authority": "40 U.S.C. 3141 / 29 CFR 5.5",
+      "canonical_calculator_url": "https://lienbond.com/benchmarks/",
+      "headline_stat": "Davis Bacon Wh347 is verified at 40 U.S.C. 3141 / 29 CFR 5.5 statutory_reference for 2026 under 40 U.S.C. 3141 / 29 CFR 5.5."
+    },
+    {
+      "id": "tp-miller-act-alt-protection-min-usd",
+      "metric_label": "Miller Act Alt Protection Min Usd",
+      "verified_value": "$35,000",
+      "statutory_authority": "FAR 28.102-1(b)",
+      "canonical_calculator_url": "https://lienbond.com/benchmarks/",
+      "headline_stat": "Miller Act Alt Protection Min Usd is verified at $35,000 for 2026 under FAR 28.102-1(b)."
+    },
+    {
+      "id": "tp-miller-act-threshold-usd",
+      "metric_label": "Miller Act Threshold Usd",
+      "verified_value": "$150,000",
+      "statutory_authority": "40 U.S.C. 3131 / FAR 28.102-1 / 90 FR 41872",
+      "canonical_calculator_url": "https://lienbond.com/benchmarks/",
+      "headline_stat": "Miller Act Threshold Usd is verified at $150,000 for 2026 under 40 U.S.C. 3131 / FAR 28.102-1 / 90 FR 41872."
+    },
+    {
+      "id": "tp-ncci-workers-comp-emr",
+      "metric_label": "Ncci Workers Comp Emr",
+      "verified_value": "NCCI Experience Rating Plan Manual / Basic Manual methodology_reference",
+      "statutory_authority": "NCCI Experience Rating Plan Manual / Basic Manual",
+      "canonical_calculator_url": "https://lienbond.com/tools/workers-compensation-class-code-rate-calculator-by-state/",
+      "headline_stat": "Ncci Workers Comp Emr is verified at NCCI Experience Rating Plan Manual / Basic Manual methodology_reference for 2026 under NCCI Experience Rating Plan Manual / Basic Manual."
+    }
+  ]
+}
